@@ -24,19 +24,19 @@ import "./styles.css";
  * If you don't have one of the social sites listed, leave it as an empty string.
  */
 const siteProps = {
-  name: "Alexandrie Grenier",
+  name: "Engr Humaira Sadir",
   title: "Web Designer & Content Creator",
-  email: "alex@example.com",
+  email: "humairasadir7@gmail.com",
   gitHub: "microsoft",
   instagram: "microsoft",
-  linkedIn: "satyanadella",
+  linkedIn: "Humaira",
   medium: "",
   twitter: "microsoft",
   youTube: "Code",
 };
 
 const primaryColor = "#4E567E";
-const secondaryColor = "#D2F1E4";
+const secondaryColor = "#efd2f1";
 
 const App = () => {
   return (
@@ -45,6 +45,7 @@ const App = () => {
       <Home name={siteProps.name} title={siteProps.title} />
       <About />
       <Portfolio />
+      
       <Footer {...siteProps} primaryColor={primaryColor} secondaryColor={secondaryColor} />
     </div>
   );
